@@ -1,0 +1,24 @@
+body
+ {
+    background-color: lightyellow; font-family: 'Timesnewroman'; text-align: center;
+ }
+
+input[type="number"]
+ {
+    width: 380px; font-size: 32px; border-radius: 6px;
+ }
+
+input[type="radio"]
+ {
+    width: 20px; height: 20px;
+ }
+
+button#convert 
+ {
+    margin-top: 10px; font-size: 32px; border-radius: 18px; 	
+ }
+
+#msg
+ {
+    font-size: 38px;
+ }
